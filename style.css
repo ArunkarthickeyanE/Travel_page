@@ -1,0 +1,80 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+#continer{
+    display: flex;
+  
+}
+.logo{
+    width:100px;
+    height:100vh;
+    background-color: black;
+    color:aliceblue;
+    padding-top:30%;
+    padding-left:30px ;
+    position:fixed;
+}
+.logo h1{
+    margin-bottom: 10px;
+}
+logo h1 i{
+    color:antiquewhite
+}
+.content{
+    width:800px;
+    height:100vh;
+    margin: 30px auto;
+    background-color: rgb(209, 173, 212);
+}
+.main_content{
+    font-size:80px;
+    width:300px;
+    margin:60px;
+}
+.travel{
+    color:palegreen;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.sub_content{
+    margin:30px;
+    width:450px;
+}
+.sub_btn{
+    display:flex;
+    width:400px;
+    justify-content: space-evenly;
+    
+}
+.btns, .btn{
+    border:2px solid  black;
+    padding:10px;
+    border-radius:30px;
+}
+.btns{
+    background-color: black;
+    color:whitesmoke;
+}
+.img_content{
+    height:100vh;
+    position: relative;
+}
+img{
+    height: 100vh;
+}
+.navbar{
+    position: fixed;
+    color: white;
+    display: flex;
+    padding: 20px;
+}
+h2{
+    margin-left:25px;
+    font-size:20px;
+}
+h2:hover{
+    text-decoration: underline;
+    color: palevioletred;
+    cursor: pointer;
+}
